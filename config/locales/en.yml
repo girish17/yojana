@@ -3408,10 +3408,10 @@ en:
         Please, check your inbox and follow the steps to start your 14-day free trial.
       domain_caption: The token will be valid for your currently configured host name.
       receive_newsletter_html: >
-        I want to receive the Yojana <a target="_blank" href="https://www.yojana.example.com/newsletter/">newsletter</a>.
+        I want to receive the Yojana <a target="_blank" href="https://matteralchemy.ai">newsletter</a>.
       consent_html: >
-        I agree with the <a target="_blank" href="https://www.yojana.girishm.info/terms-of-service/">terms of service</a>
-        and the <a target="_blank" href="https://www.yojana.girishm.info/data-privacy-and-security/">privacy policy</a>.
+        I agree with the <a target="_blank" href="https://matteralchemy.ai/terms">terms of service</a>
+        and the <a target="_blank" href="https://matteralchemy.ai/privacy">privacy policy</a>.
 
   email_calendar_updates:
     state:
@@ -4430,7 +4430,7 @@ en:
   label_open_work_packages: "open"
   label_open_work_packages_plural: "open"
   label_openproject_website: "OpenProject website"
-  label_yojana_website: "Yojana website"
+  label_yojana_website: "MatterAlchemy website"
   label_optional_description: "Description"
   label_options: "Options"
   label_other: "Other"
@@ -4889,7 +4889,7 @@ en:
     and “Get started” videos (%{get_started_link}) to make your first steps in Yojana as easy as possible.
     <br />
     If you have any further questions, consult our documentation (%{documentation_link}) or contact your administrator.
-  mail_body_register_closing: "Your Yojana team"
+  mail_body_register_closing: "Your MatterAlchemy team"
   mail_body_register_ending: "Stay connected! Kind regards,"
   mail_body_reminder: "%{count} work package(s) that are assigned to you are due in the next %{days} days:"
   mail_body_group_reminder: '%{count} work package(s) that are assigned to group "%{group}" are due in the next %{days} days:'

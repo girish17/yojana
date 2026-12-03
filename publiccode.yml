@@ -5,7 +5,7 @@
 publiccodeYmlVersion: '0.2'
 name: Yojana
 applicationSuite: Yojana
-url: 'https://yojana.girishm.info'
+url: 'https://matteralchemy.ai'
 roadmap: 'https://yojana.girishm.info/roadmap'
 releaseDate: '2026-01-27'
 softwareVersion: '17.0.2'
@@ -48,9 +48,8 @@ dependsOn:
 maintenance:
   type: contract
   contacts:
-    - name: OpenProject GmbH
-      email: sales@openproject.com
-      phone: '+4928877707'
+    - name: MatterAlchemy
+      email: info@matteralchemy.ai
 legal:
   license: GPL-3.0-or-later
   mainCopyrightOwner: OpenProject GmbH
@@ -134,6 +133,8 @@ description:
       tailored to the needs of public administration. It supports project
       planning, task management, Agile workflows, time tracking, and project
       portfolio management.
+
+      Yojana is an in-house product built and hosted by MatterAlchemy (https://matteralchemy.ai).
 
       The software can be deployed on an organization’s own infrastructure, ensuring that users retain full control over their data and systems.
       

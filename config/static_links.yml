@@ -21,15 +21,15 @@ configuration_guide:
   href: https://yojana.girishm.info/docs/installation-and-operations/configuration/
   label: links.configuration_guide
 contact:
-  href: https://yojana.girishm.info/contact/
+  href: https://matteralchemy.ai/contact
   label: links.get_in_touch
 contact_us:
-  href: https://yojana.girishm.info/contact/
+  href: https://matteralchemy.ai/contact
 crowdin:
   href: https://yojana.girishm.info/docs/contributions-guide/translate-yojana/
   label: :label_add_edit_translations
 data_privacy:
-  href: https://yojana.girishm.info/legal/privacy/
+  href: https://matteralchemy.ai/privacy
   label: :label_privacy_policy
 date_format_settings_documentation:
   href: https://yojana.girishm.info/docs/system-admin-guide/calendars-and-dates/#date-format
@@ -242,5 +242,5 @@ user_guide:
 webinar_videos:
   href: https://www.youtube.com/watch?v=un6zCm8_FT4
 website:
-  href: https://yojana.girishm.info
+  href: https://matteralchemy.ai
   label: label_yojana_website

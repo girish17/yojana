@@ -307,7 +307,7 @@ module Settings
       consent_info: {
         default: {
           en: "## Consent\n\nYou need to agree to the [privacy and security policy]" +
-            "(https://yojana.girishm.info/data-privacy-and-security/) of this Yojana instance."
+            "(https://matteralchemy.ai/privacy) of this Yojana instance."
         }
       },
       # Indicates whether or not users need to consent to something such as privacy policy.
@@ -757,7 +757,7 @@ module Settings
         default: true
       },
       mail_from: {
-        default: "yojana@girishm.info"
+        default: "yojana@matteralchemy.ai"
       },
       mail_handler_api_key: {
         format: :string,
@@ -1202,11 +1202,11 @@ module Settings
       },
       software_name: {
         description: "Override software application name",
-        default: "OpenProject"
+        default: "Yojana"
       },
       software_url: {
         description: "Override software application URL",
-        default: "https://yojana.girishm.info"
+        default: "https://matteralchemy.ai"
       },
       sql_slow_query_threshold: {
         description: "Time limit in ms after which queries will be logged as slow queries",
