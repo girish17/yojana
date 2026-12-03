@@ -204,7 +204,7 @@ out="$(az vm run-command invoke \
   --scripts "docker ps --filter name=${CONTAINER_NAME} --format '{{.Image}}'" \
   --query "value[0].message" -o tsv)"
 
-running="$(printf '%s\n' "$out" | awk '/^\[stdout\]/{getline; print; exit}' | tr -d '\r')"
+running="$(printf '%s\n' "$out" | awk '/^[[]stdout[]]/{getline; print; exit}' | tr -d '\r')"
 [ -n "$running" ] || { echo "Could not determine running beta image."; exit 1; }
 
 case "$running" in
