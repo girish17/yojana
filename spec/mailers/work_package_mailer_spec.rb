@@ -113,13 +113,13 @@ RSpec.describe WorkPackageMailer do
     it "has a message id header" do
       Timecop.freeze(Time.current) do
         expect(mail.message_id)
-          .to eql "op.journal-#{journal.id}.#{Time.current.strftime('%Y%m%d%H%M%S')}.#{recipient.id}@girishm.info"
+          .to eql "op.journal-#{journal.id}.#{Time.current.strftime('%Y%m%d%H%M%S')}.#{recipient.id}@matteralchemy.ai"
       end
     end
 
     it "has a references header" do
-      journal_part = "op.journal-#{journal.id}@girishm.info"
-      work_package_part = "op.work_package-#{work_package.id}@girishm.info"
+      journal_part = "op.journal-#{journal.id}@matteralchemy.ai"
+      work_package_part = "op.work_package-#{work_package.id}@matteralchemy.ai"
 
       expect(mail.references)
         .to eql [work_package_part, journal_part]
@@ -217,7 +217,7 @@ RSpec.describe WorkPackageMailer do
 
       it "has a references header" do
         expect(mail.references)
-          .to eql "op.work_package-#{work_package.id}@girishm.info"
+          .to eql "op.work_package-#{work_package.id}@matteralchemy.ai"
       end
     end
 
@@ -254,7 +254,7 @@ RSpec.describe WorkPackageMailer do
 
       it "has a references header" do
         expect(mail.references)
-          .to eql "op.work_package-#{work_package.id}@girishm.info"
+          .to eql "op.work_package-#{work_package.id}@matteralchemy.ai"
       end
     end
 

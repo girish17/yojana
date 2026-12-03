@@ -77,7 +77,7 @@ RSpec.describe RecurringMeetings::ICalService, type: :model do # rubocop:disable
       expect(parsed_events.count).to eq(1)
       expect(series_ical).to include("LOCATION:https://example.com/meet/important-meeting")
       expect(series_ical).to include("SUMMARY:Weekly")
-      expect(series_ical).to include("CN=Yojana:mailto:yojana@girishm.info")
+      expect(series_ical).to include("CN=Yojana:mailto:yojana@matteralchemy.ai")
       expect(series_ical).to include("ATTENDEE;CN=Bob Barker;EMAIL=bob@example.com")
       expect(series_ical).to include("ATTENDEE;CN=Foo Fooer;EMAIL=foo@example.com")
       expect(series_ical).to include("RRULE:FREQ=WEEKLY;UNTIL=20251202T000000Z")

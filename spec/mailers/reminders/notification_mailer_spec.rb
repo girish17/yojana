@@ -70,7 +70,7 @@ RSpec.describe Reminders::NotificationMailer do
 
     it "sets the expected message_id header" do
       expect(mail.message_id)
-        .to eql "op.reminder.#{Time.current.strftime('%Y%m%d%H%M%S')}.#{recipient.id}@girishm.info"
+        .to eql "op.reminder.#{Time.current.strftime('%Y%m%d%H%M%S')}.#{recipient.id}@matteralchemy.ai"
     end
 
     it "sets the expected openproject headers" do

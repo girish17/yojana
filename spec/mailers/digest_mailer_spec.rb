@@ -75,7 +75,7 @@ RSpec.describe DigestMailer do
     it "sets the expected message_id header" do
       allow(Time).to receive(:current).and_return(Time.current)
 
-      expect(mail.message_id).to eql "op.digest.#{Time.current.strftime('%Y%m%d%H%M%S')}.#{recipient.id}@girishm.info"
+      expect(mail.message_id).to eql "op.digest.#{Time.current.strftime('%Y%m%d%H%M%S')}.#{recipient.id}@matteralchemy.ai"
     end
 
     it "sets the expected openproject headers" do
