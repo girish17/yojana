@@ -211,7 +211,7 @@ RSpec.describe WorkPackageMailer do
 
         it "includes the semantic identifier without # prefix in the subject" do
           expect(mail.subject).to include("PROJ-42")
-          expect(mail.subject).not_to match(/#PROJ-42/)
+          expect(mail.subject).not_to include("#PROJ-42")
         end
       end
 
@@ -248,7 +248,7 @@ RSpec.describe WorkPackageMailer do
 
         it "includes the semantic identifier without # prefix in the subject" do
           expect(mail.subject).to include("PROJ-42")
-          expect(mail.subject).not_to match(/#PROJ-42/)
+          expect(mail.subject).not_to include("#PROJ-42")
         end
       end
 

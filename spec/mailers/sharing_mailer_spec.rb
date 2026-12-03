@@ -118,8 +118,15 @@ RSpec.describe SharingMailer do
 
     it "has a message id header" do
       Timecop.freeze(Time.current) do
+        expected_message_id = format(
+          "op.member-%<member>s.%<timestamp>s.%<user>s@matteralchemy.ai",
+          member: work_package_member.id,
+          timestamp: Time.current.strftime("%Y%m%d%H%M%S"),
+          user: current_user.id
+        )
+
         expect(mail.message_id)
-          .to eq("op.member-#{work_package_member.id}.#{Time.current.strftime('%Y%m%d%H%M%S')}.#{current_user.id}@matteralchemy.ai")
+          .to eq(expected_message_id)
       end
     end
   end

@@ -31,7 +31,7 @@
 require "spec_helper"
 require "icalendar"
 
-RSpec.describe RecurringMeetings::ICalService, type: :model do # rubocop:disable RSpec/SpecFilePathFormat
+RSpec.describe RecurringMeetings::ICalService, type: :model do
   shared_let(:user) do
     create(:user, firstname: "Bob", lastname: "Barker",
                   mail: "bob@example.com", preferences: { time_zone: "America/New_York" })
