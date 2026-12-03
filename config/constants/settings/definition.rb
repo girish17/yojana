@@ -307,7 +307,7 @@ module Settings
       consent_info: {
         default: {
           en: "## Consent\n\nYou need to agree to the [privacy and security policy]" +
-            "(https://matteralchemy.ai/privacy) of this Yojana instance."
+            "(https://yojana.matteralchemy.ai/privacy) of this Yojana instance."
         }
       },
       # Indicates whether or not users need to consent to something such as privacy policy.
@@ -1206,7 +1206,7 @@ module Settings
       },
       software_url: {
         description: "Override software application URL",
-        default: "https://matteralchemy.ai"
+        default: "https://yojana.matteralchemy.ai"
       },
       sql_slow_query_threshold: {
         description: "Time limit in ms after which queries will be logged as slow queries",
@@ -1390,7 +1390,7 @@ module Settings
       },
       youtube_channel: {
         description: "Link to YouTube channel in help menu",
-        default: "https://yojana.girishm.info"
+        default: "https://yojana.matteralchemy.ai"
       },
       capture_external_links: {
         description: "Redirect external links through a warning page before leaving the application",

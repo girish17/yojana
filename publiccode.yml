@@ -5,8 +5,8 @@
 publiccodeYmlVersion: '0.2'
 name: Yojana
 applicationSuite: Yojana
-url: 'https://matteralchemy.ai'
-roadmap: 'https://yojana.girishm.info/roadmap'
+url: 'https://yojana.matteralchemy.ai'
+roadmap: 'https://yojana.matteralchemy.ai/roadmap'
 releaseDate: '2026-01-27'
 softwareVersion: '17.0.2'
 developmentStatus: stable
@@ -101,8 +101,8 @@ localisation:
 description:
   en:
     localisedName: Yojana
-    documentation: 'https://yojana.girishm.info/docs'
-    apiDocumentation: 'https://yojana.girishm.info/docs/api'
+    documentation: 'https://yojana.matteralchemy.ai/docs'
+    apiDocumentation: 'https://yojana.matteralchemy.ai/docs/api'
     shortDescription: Web-based project- and project portfolio management software
     screenshots:
       - screenshots/opencode_openproject_1_homepage.png
@@ -139,7 +139,7 @@ description:
 
       The software can be deployed on an organization’s own infrastructure, ensuring that users retain full control over their data and systems.
       
-      Additionally, the manufacturer offers hosting in a data center within the European Union in their [Enterprise Cloud](https://yojana.girishm.info/enterprise-edition/), which complies with the General Data Protection Regulation (GDPR).
+      Additionally, the manufacturer offers hosting in a data center within the European Union in their [Enterprise Cloud](https://yojana.matteralchemy.ai/enterprise-edition/), which complies with the General Data Protection Regulation (GDPR).
 
       Yojana complies with the requirements of the [BSI IT-Grundschutz](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/it-grundschutz_node.html) and is continuously tested against the WCAG 2.1 guidelines, as demonstrated in the [audit report](https://gitlab.opencode.de/bmi/opendesk/info/-/blob/main/24.03/Barrierefreiheit/Barrierefreiheitsbericht%20-%20Komponente%20Projekte.pdf).
 
@@ -151,8 +151,8 @@ description:
     genericName: Yojana
   de:
     localisedName: Yojana
-    documentation: 'https://yojana.girishm.info/de/docs/'
-    apiDocumentation: 'https://yojana.girishm.info/de/docs/api'
+    documentation: 'https://yojana.matteralchemy.ai/de/docs/'
+    apiDocumentation: 'https://yojana.matteralchemy.ai/de/docs/api'
     shortDescription: Web-basierte Projekt-Management und Projektportfolio-Mangement Software
     screenshots:
       - screenshots/opencode_openproject_1_homepage.png
@@ -183,7 +183,7 @@ description:
 
       Die Software kann in der eigenen Infrastruktur betrieben werden, sodass einsetzende Organisationen die volle Kontrolle über ihre Daten behalten.
       
-      Zusätzlich bietet der Hersteller in ihrer [Enterprise Cloud](https://yojana.girishm.info/de/enterprise-edition) ein Hosting in einem Rechenzentrum innerhalb der Europäischen Union an, das gemäß der Datenschutz-Grundverordnung (DS-GVO) erfolgt.
+      Zusätzlich bietet der Hersteller in ihrer [Enterprise Cloud](https://yojana.matteralchemy.ai/de/enterprise-edition) ein Hosting in einem Rechenzentrum innerhalb der Europäischen Union an, das gemäß der Datenschutz-Grundverordnung (DS-GVO) erfolgt.
 
       Yojana entspricht den Anforderungen des [BSI
       IT-Grundschutzes](https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/it-grundschutz_node.html)
