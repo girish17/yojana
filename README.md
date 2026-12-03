@@ -2,7 +2,7 @@
 
 ![Yojana logo](app/assets/images/logo_yojana.png)
 
-Yojana is a web-based project management software. It is an in-house product built and hosted by MatterAlchemy ([matteralchemy.ai](https://matteralchemy.ai)).
+Yojana is a web-based project management software. MatterAlchemy built Yojana to handle the project and portfolio management within its startup.
 
 Yojana's key features are:
 
