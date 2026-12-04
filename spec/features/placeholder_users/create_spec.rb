@@ -46,7 +46,7 @@ RSpec.describe "create placeholder users", :selenium do
 
         new_placeholder_user = PlaceholderUser.order(Arel.sql("id DESC")).first
 
-        expect(current_path).to eql(edit_placeholder_user_path(new_placeholder_user.id))
+        expect(page).to have_current_path(edit_placeholder_user_path(new_placeholder_user.id))
       end
     end
 
@@ -57,7 +57,7 @@ RSpec.describe "create placeholder users", :selenium do
         new_placeholder_user_page.fill_in! name: "UX Designer"
         new_placeholder_user_page.submit!
 
-        expect(page).to have_text "is only available in the OpenProject Enterprise edition"
+        expect(page).to have_text "is only available in the Yojana Enterprise edition"
       end
     end
   end

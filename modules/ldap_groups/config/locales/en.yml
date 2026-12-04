@@ -60,7 +60,7 @@ en:
 
           Leave this option empty to reuse the base DN of the connection
         member_lookup_attribute_text: >
-          Leave empty to use the default reverse lookup: OpenProject searches for users whose memberOf attribute matches the group DN.
+          Leave empty to use the default reverse lookup: Yojana searches for users whose memberOf attribute matches the group DN.
           This requires the memberOf attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay).
 
           Set this to the attribute name on group entries that lists member DNs to use forward lookup instead.
@@ -80,7 +80,7 @@ en:
         It depends on LDAP groups need to use the <em>groupOfNames / memberOf</em> attribute set to be working with Yojana.
         <br/>
         Groups are synchronized hourly through a cron job.
-        <a href="https://www.yojana.girishm.info/help/administration/manage-ldap-authentication/">Please see our documentation on this topic</a>.
+        <a href="https://yojana.matteralchemy.ai/help/administration/manage-ldap-authentication/">Please see our documentation on this topic</a>.
 
       no_results: 'No synchronized groups found.'
       no_members: 'This group has no synchronized members yet.'

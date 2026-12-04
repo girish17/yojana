@@ -157,7 +157,7 @@ shortcuts:
   label: homescreen.links.shortcuts
 wiki_docs:
   xwiki_setup:
-    href: https://www.openproject.org/docs/system-admin-guide/integrations/
+    href: https://yojana.matteralchemy.ai/docs/system-admin-guide/integrations/
 storage_docs:
   health_status:
     href: https://yojana.matteralchemy.ai/docs/system-admin-guide/files/external-file-storages/health-status/
